@@ -45,7 +45,7 @@ namespace DVD_Project_2025
             {
                 _LogoYPos += 1;
             }
-            if (Keyboard.GetState().IsKeyDown(Keys.S))
+            if (Keyboard.GetState().IsKeyDown(Keys.S)) //movement
                 {
                     _LogoYPos += -1;
                 }
