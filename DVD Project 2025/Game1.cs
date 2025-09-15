@@ -17,7 +17,7 @@ namespace DVD_Project_2025
             Content.RootDirectory = "Content";
             IsMouseVisible = true;
             _graphics.PreferredBackBufferWidth = 1280;
-            _graphics.PreferredBackBufferHeight = 720;
+            _graphics.PreferredBackBufferHeight = 720; //hello
         }
 
         protected override void Initialize()
@@ -43,7 +43,7 @@ namespace DVD_Project_2025
             // TODO: Add your update logic here
 
             base.Update(gameTime);
-            _LogoXPos += 2;
+            _LogoXPos += 2; 
             
             
             
