@@ -41,12 +41,29 @@ namespace DVD_Project_2025
                 Exit();
 
             // TODO: Add your update logic here
+            if (Keyboard.GetState().IsKeyDown(Keys.W))
+            {
+                _LogoYPos += 1;
+            }
+            if (Keyboard.GetState().IsKeyDown(Keys.S))
+                {
+                    _LogoYPos += -1;
+                }
+            if (_LogoXPos + 50 >= _graphics.PreferredBackBufferWidth)
+            {
+                _LogoXPos += -3;
+            }
+            if (_LogoYPos + 50 >= _graphics.PreferredBackBufferHeight)
+            {
+                _LogoYPos += -4;
+            }
+
+
+
+
 
             base.Update(gameTime);
-            _LogoXPos += 2; 
-            
-            
-            
+
         }
 
         protected override void Draw(GameTime gameTime)
